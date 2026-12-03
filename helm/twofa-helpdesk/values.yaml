@@ -55,7 +55,7 @@ waitForDependency:
   image:
     registry: ""
     repository: "nubus/images/wait-for-dependency"
-    tag: "0.36.23@sha256:ca155b32dc35dbd4e6e2a954f01703e98c847b66b895c3fa04b57326f2a21f61"
+    tag: "0.36.24@sha256:9b8db340a0058d45bea72b7075fc9bbde86c47f25bb27193d2efc588892881e7"
     sha256: ""  # Optional
     # -- Image pull policy. This setting has higher precedence than global.imagePullPolicy.
     pullPolicy: null
@@ -72,7 +72,7 @@ keycloakBootstrap:
   image:
     registry: ""
     repository: "nubus/images/keycloak-bootstrap"
-    tag: "26.8.2-nubus2@sha256:e35822b787f05963aad08dc15beec8b192a5f74f739eed778d8a68242e594aae"
+    tag: "26.8.2-nubus4@sha256:31378eecb73f450f284465d00b861ff4c38af786789f96c9523abff5cb92ab16"
     sha256: ""  # Optional
     # -- Image pull policy. This setting has higher precedence than global.imagePullPolicy.
     pullPolicy: null
