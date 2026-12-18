@@ -868,7 +868,7 @@ null
 			<td>keycloakBootstrap.image.tag</td>
 			<td>string</td>
 			<td><pre lang="json">
-"26.8.3-nubus2@sha256:ef7845d0b770b1d00d7c4e7b51843406148bb48ddd8ae4af63157f250e2ddff5"
+"26.8.3-nubus3@sha256:7107c1228f27afbe1ab1cfb932417be4c01d9f5692db27d5dff362e6b8347123"
 </pre>
 </td>
 			<td></td>
@@ -1993,7 +1993,7 @@ null
 			<td>waitForDependency.image.tag</td>
 			<td>string</td>
 			<td><pre lang="json">
-"0.36.25@sha256:450275de2df6e32c749a0ceb19cd5a3da80cd6da4152e5719a1b212ad35b94dd"
+"0.36.26@sha256:21e8ad120246fabbceac9da284e3c9243ed6b859eccb55139f5e18b70356a6c3"
 </pre>
 </td>
 			<td></td>
